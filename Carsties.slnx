@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <File Path="src/Bcs/BcsReadMe.md" />
+    <File Path="src/Bcs/BcsReadMe.md.saved.bak" />
+    <File Path="src/Bcs/images/image001.png" />
+    <Project Path="src/AuctionService/AuctionService.csproj" />
+  </Folder>
+</Solution>

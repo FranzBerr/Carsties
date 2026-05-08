@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch with dotnet watch",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "watch",
+      "program": "${workspaceFolder}/src/AuctionService/bin/Debug/net10.0/AuctionService.dll",
+      "cwd": "${workspaceFolder}/src/AuctionService",
+      "console": "integratedTerminal",
+      "stopAtEntry": false
+    },
+    {
+      "name": "Attach to dotnet watch",
+      "type": "coreclr",
+      "request": "attach",
+      "processName": "dotnet"
+    }
+  ]
+}

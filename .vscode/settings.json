@@ -1,0 +1,11 @@
+{
+    "workbench.colorTheme": "Visual Studio 2019 Dark",
+    "files.exclude": {
+        "**/bin": true,
+        "**/obj": true,
+        "**/out": true,
+        "**/publish": true,
+        ".vs": true,
+        ".vscode": true
+    }
+}

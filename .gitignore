@@ -1,0 +1,38 @@
+# --- .NET build artifacts ---
+bin/
+obj/
+**/bin/
+**/obj/
+out/
+publish/
+
+# --- VS Code ---
+#.vscode/
+
+# --- User-specific files ---
+*.user
+*.suo
+
+# --- Logs / temp ---
+*.log
+*.tmp
+*.cache
+
+# --- Docker ---
+**/Dockerfile.deps
+**/Dockerfile.dev
+**/Dockerfile.local
+**/Dockerfile.tmp
+**/docker-compose.override.yml
+
+# --- OS-specific ---
+.DS_Store
+Thumbs.db
+
+# --- Rider / JetBrains (falls du mal wechselst) ---
+.idea/
+*.iml
+
+# --- Node (falls Frontend später kommt) ---
+node_modules/
+dist/
